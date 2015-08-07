@@ -1,24 +1,28 @@
-Lady Lake City pet adoption getting animal info out to the public (real time or close) also lost or missing animals
+Lady Lake City pet adoption 
+getting animal info out to the public (real time or close) also lost or missing animals
 Sunshine laws – what must be disclosed vs. what info must be destroyed (avoidance of collection of PII)
 How to market apps once they are available? Campaign Twitter, Facebook, etc.
-Health inspection data available (restaurant)
-all municipalities have similar problems “with not for” model for development of municipality supporting apps
-Michigan CfA city voices
+Michigan Code for America City Voices
 WordPress System – plugin
 Shortcodes
 Adopt-A-Pet API access
 Lady Lake Animal Control App
 WordPress Plugin
 1. Search for Plugin in directory to see if there is anything close to what we want
+  Potential Plugins to work with:
+  Advanced Custom Fields (ACF) Plugin
+  The Lost and Found Plugin
+  Find Your Nearest Plugin (for location within a radius)
 2. Data:
-a. Breed
-b. size
-c. color
-Advanced Custom Fields (ACF) Plugin
+  a. Breed
+  b. size
+  c. color
+
 From Jacob Whitney
 WordPress plugin
-Adoption and lost animal 
+Adoption and lost animal
 
+Fields discussed:
 Breed (official and slang): drop down
 Size range
 Color
@@ -42,9 +46,7 @@ Behavior
 Personality demographics
 Bio text field 
 
-Unique characteristics
-Missing leg
-Blue eyes 
+Unique characteristics, e.g., missing leg, blue eyes, etc. 
 
 Tags
 Tags embedded with certain inputs 
@@ -67,6 +69,7 @@ Lost dogs only available to people seeking lost with early release date, then se
 Watch list status update
 Fall off page after certain statuses
 
+From Slack
 8/6/15
 acodenise [9:02 PM] chipkeefer........in reference to your comment above...so that i do not have to scroll thru 100 breeds....what is i entered the first letter and the breed search could be minimized for selection?
 
